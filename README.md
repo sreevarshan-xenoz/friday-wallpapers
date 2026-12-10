@@ -14,7 +14,7 @@ FRIDAY downloads only the files `manifest.json` lists and refuses any file whose
 
 | Pack | What it is |
 |---|---|
-| `pop` | Soft pastel anime-style illustrations for the FRIDAY Pop look. Original characters, made with Google Flow. |
+| `pop` | 203 soft pastel anime-style illustrations for the FRIDAY Pop look. Original characters, AI-made with Google Flow (Nano Banana). |
 
 ## Layout
 

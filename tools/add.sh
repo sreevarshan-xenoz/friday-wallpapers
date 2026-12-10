@@ -8,7 +8,7 @@ command -v identify >/dev/null || { echo "needs ImageMagick (identify)" >&2; exi
 entries=()
 while IFS= read -r -d '' f; do
   pack=$(basename "$(dirname "$f")"); file=$(basename "$f"); name=${file%.*}
-  read -r w h < <(identify -format '%w %h' "${f}[0]")
+  wh=$(identify -format '%w %h' "${f}[0]"); w=${wh% *}; h=${wh#* }
   tags=""
   [ -f "packs/$pack/tags.tsv" ] && tags=$(awk -F'\t' -v n="$name" '$1==n{print $2}' "packs/$pack/tags.tsv")
   entries+=("$(jq -nc --arg pack "$pack" --arg name "$name" --arg path "$f" \
